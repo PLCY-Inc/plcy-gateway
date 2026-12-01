@@ -19,7 +19,7 @@ Planned scope for the first release:
 | Capability | What it does |
 |---|---|
 | Model routing | One endpoint for OpenAI, Claude, Gemini and other LLMs |
-| PII and secrets protection | Detects sensitive data in a request, then redacts, masks or blocks it by policy |
+| PII and secrets protection | Detects sensitive data in a request, then redacts, masks, tokenizes or blocks it by policy |
 | Policy enforcement | Applies your rules to every request, for every model |
 | Decision Receipts | A verifiable record of what was enforced on each request |
 
